@@ -1,0 +1,78 @@
+body {
+   font-family: Alef;
+   background-color: lightyellow;
+}
+
+
+h2 {
+    color: lightgreen;
+    text-align: center;
+}
+
+#pageTitle {
+    color: navy;
+    text-align: center;
+    background-color: lightgray;
+    padding: 15px;
+}
+
+.section {
+    background-color: #f0f8ff;
+    border: 2px solid navy;
+    padding: 15px;
+    margin: 20px;
+}
+
+.section h2 {
+    color: red;
+    text-align: right;
+}
+
+
+p {
+    font-size:72px;
+    font-weight: bold; 
+    font-style: italic;
+    text-decoration: underline;
+    font-family: Papyrus;
+    color: blue;
+}
+
+
+.section1 {
+    background-color: #cc99ff;
+    border: 20px solid black;
+    padding: 20px;
+    margin: 40px;
+    width: 60%;
+}
+
+.section1 h2 {
+    color: lightgreen;
+}
+
+a {
+color: orange; 
+}
+
+.section1 a {
+color: red; 
+text-decoration: none; 
+}
+
+a:hover {
+color: green;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
